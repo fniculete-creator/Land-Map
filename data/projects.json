@@ -1042,7 +1042,7 @@
  "2364011022": {
   "case": "VTT-85335-SH-HCA",
   "status": "submitted",
-  "rawStatus": "Pending (On Hold)",
+  "rawStatus": "Pending",
   "bill": "SB 684/1123",
   "filed": "2026-08-07",
   "decided": null,
@@ -1054,7 +1054,7 @@
   "rep": "Michelle Lannan",
   "repCompany": "",
   "phone": "",
-  "desc": "SB 684/1123 filing, scope not yet stated in PDIS. Valley Village/Studio City, CD 2. Filed 08/07/2026, on hold.",
+  "desc": "SB 684/1123 filing, scope not yet stated in PDIS. Valley Village/Studio City, CD 2. Filed 08/07/2026; hold released as of 12/08/2026.",
   "lng": -118.391356,
   "lat": 34.150674,
   "lotSqft": 18841,
