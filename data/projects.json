@@ -976,7 +976,7 @@
  "2157002126": {
   "case": "VTT-85344-SH-HCA",
   "status": "submitted",
-  "rawStatus": "Pending (On Hold)",
+  "rawStatus": "Pending",
   "bill": "SB 1123",
   "filed": "2026-06-12",
   "decided": null,
@@ -988,7 +988,7 @@
   "rep": "Ben Ansari",
   "repCompany": "Complete Package Drafting",
   "phone": "",
-  "desc": "Subdivide vacant lot into ten lots for ten SFDs. Filed 06/12/2026, assigned 07/20/2026 (Laura Frazin Steele), on hold. Owner lives on the same street (18210 Hatteras); lot bought 2012 for $60K under Tracht Gut LLC.",
+  "desc": "Subdivide vacant lot into ten lots for ten SFDs. Filed 06/12/2026, assigned 07/20/2026 (Laura Frazin Steele), hold released as of 12/15/2026. Owner lives on the same street (18210 Hatteras); lot bought 2012 for $60K under Tracht Gut LLC.",
   "lng": -118.533146,
   "lat": 34.178141,
   "lotSqft": 21820,
