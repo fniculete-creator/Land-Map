@@ -37,6 +37,7 @@
         <datalist id="hood-list"></datalist>
       </div>
       <div id="topbar-right">
+        <button id="chat-btn" class="hidden" title="Ask a question about the data on this site">Ask</button>
         <button id="cart-btn" title="Export cart — carted properties export to Excel">🛒 Cart <span id="cart-count"></span></button>
         <button id="sat-btn" title="Toggle satellite">Satellite</button>
       </div>
@@ -346,10 +347,25 @@
       </main>
 
       <aside id="detail-panel" class="hidden"></aside>
+
+      <section id="chat-panel" class="hidden" aria-label="Ask Land">
+        <div id="chat-head">
+          <strong>Ask Land</strong>
+          <button type="button" id="chat-new">New Chat</button>
+          <button type="button" id="chat-close" aria-label="Close">✕</button>
+        </div>
+        <div id="chat-log" aria-live="polite"></div>
+        <form id="chat-form">
+          <textarea id="chat-input" rows="2" maxlength="4000" placeholder="Ask about cases, listings or sales…"></textarea>
+          <button type="submit" id="chat-send">Ask</button>
+        </form>
+        <p id="chat-foot">AI answers from this site's data. Verify before relying on them.</p>
+      </section>
     </div>
   </div>
 
   <script src="vendor/pmtiles/pmtiles.js"></script>
   <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/chat.js"></script>
 </body>
 </html>

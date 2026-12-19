@@ -2757,6 +2757,31 @@ const LandMap = {
       },
     });
   },
+  // The chat's links: open one record on the map ("project:AIN", "listing:AIN",
+  // "sold:AIN", "slo:CASE", "ed1:CASE", "comp:ROW"), on the program it belongs to.
+  async openRecord(ref) {
+    const [kind, id] = ref.split(/:(.*)/s);
+    if (kind === "comp") await ensureCompsLoaded();
+    const rec = { project: sbProjects, listing: omListings, sold: soldLand, slo: sloCases, ed1: ed1Cases, comp: compSales }[kind]?.[id];
+    if (!rec) return false;
+    const prog = { slo: "slo", ed1: "ed1", comp: "comps" }[kind] || "sb1123";
+    document.querySelector(`.prog-tab[data-prog="${prog}"]`).click();
+    const om = kind === "listing", sold = kind === "sold";
+    if (prog === "sb1123" && (state.om !== om || state.sold !== sold)) {
+      state.om = om;
+      state.sold = sold;
+      if (om || sold) state.dealStatus = "any";
+      syncControlsFromState();
+      applyFilters();
+    }
+    const at = rec.lng == null ? null : { lng: rec.lng, lat: rec.lat };
+    if (at) map.flyTo({ center: at, zoom: 16, duration: 1200 });
+    if (kind === "slo") showSloDetail(rec);
+    else if (kind === "ed1") showEd1Detail(rec);
+    else if (kind === "comp") showCompDetail(rec);
+    else showDetail({ ain: id, a: rec.address || rec.a || "", lsf: rec.lotSqft ?? rec.lsf, t: rec.tier || rec.t || "" }, at);
+    return true;
+  },
   get map() { return map; },
   get state() { return state; },
   // OZ 2.0 internals (used by tests/tools).

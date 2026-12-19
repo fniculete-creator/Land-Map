@@ -246,3 +246,20 @@ filtering, popup, assessor links, URL-hash state.
 - Scheduled data refresh (GitHub Actions cron → R2) and email notifications
   for new parcels matching saved searches.
 - Owner-data import (licensed assessor roll / third-party) for mail-merge.
+
+## Ask Land (the chat)
+
+The **Ask** button opens a chat that answers questions from the site's data
+files and, for construction progress, the City's live permit and inspection
+records. `api/chat.js` runs Claude with two tools: `search_data`
+(`api/_lib/data.js`: filter, count, total, group, sort) and
+`construction_progress` (`api/_lib/construction.js`). All counting happens in
+those files, not in the model. Links in an answer open the site on the map.
+
+- **Setup:** add `ANTHROPIC_API_KEY` to the Vercel project's environment
+  variables and redeploy. Without it the Ask button stays hidden.
+- **New dataset or field:** add it to `LOADERS` in `api/_lib/data.js`, describe
+  it in `SYSTEM` in `api/chat.js`, and add a new file to `includeFiles` in
+  `vercel.json`.
+- **Test:** `npm install`, then `CHROMIUM_PATH=... node tests/chat.verify.mjs`
+  (no key needed). For real answers, run `node tests/chat.server.mjs 8124` with a key.

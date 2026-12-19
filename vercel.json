@@ -4,9 +4,21 @@
     {
       "source": "/(.*)\\.pmtiles",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" },
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/chat.js": {
+      "maxDuration": 120,
+      "includeFiles": "data/{projects,listings,sold_land,slo,ed1,comps_small_lot}.json"
+    }
+  }
 }

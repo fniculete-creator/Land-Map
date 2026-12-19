@@ -1,0 +1,11 @@
+{
+  "name": "land-map",
+  "private": true,
+  "description": "LAAA Land. Static site; dependencies are for api/chat.js (SDK) and tests (playwright-core).",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}
