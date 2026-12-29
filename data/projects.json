@@ -1451,7 +1451,7 @@
  "5156004009": {
   "case": "AA-2026-6195-PM-SH-HCA",
   "status": "submitted",
-  "rawStatus": "Pending",
+  "rawStatus": "Pending (On Hold)",
   "bill": "SB 1123",
   "filed": "2026-11-24",
   "decided": null,
@@ -1463,7 +1463,7 @@
   "rep": "Soong Tomas Kim",
   "repCompany": "STK Architects",
   "phone": "",
-  "desc": "Demolish the existing house and subdivide one RD1.5 lot into 2 lots per SB 1123, one single-family home on each. Existing 1910 SFR, 1,404 SF; Chris Bo Park bought 04/14/2023 for $783,000 (PDIS lists the applicant as Chris Parker). Rampart Village, CD 13. Filed 11/24/2026, assigned 11/24/2026 (David Urita), not on hold.",
+  "desc": "Demolish the existing house and subdivide one RD1.5 lot into 2 lots per SB 1123, one single-family home on each. Existing 1910 SFR, 1,404 SF; Chris Bo Park bought 04/14/2023 for $783,000 (PDIS lists the applicant as Chris Parker). Rampart Village, CD 13. Filed 11/24/2026, assigned 12/09/2026 (Jonathan Ayon), on hold as of 12/29/2026.",
   "lng": -118.283918,
   "lat": 34.073364,
   "lotSqft": 4812,
